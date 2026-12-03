@@ -73,8 +73,23 @@
             height: auto;
         }
 
+        .hero-banner::after {
+            position: absolute;
+            z-index: 0;
+            inset: 0;
+            background: linear-gradient(
+                to top,
+                var(--color-primary-red) 0%,
+                rgba(219, 31, 50, 0.95) 25%,
+                rgba(219, 31, 50, 0) 52%
+            );
+            content: "";
+            pointer-events: none;
+        }
+
         .hero-banner-content {
             position: absolute;
+            z-index: 1;
             right: 7%;
             bottom: 9%;
             left: 7%;
@@ -190,18 +205,10 @@
         }
 
         .campus-stat-icon {
-            width: 70px;
-            height: 70px;
-            fill: none;
-            stroke: currentColor;
-            stroke-linecap: round;
-            stroke-linejoin: round;
-            stroke-width: 2;
-        }
-
-        .campus-stat-icon .icon-fill {
-            fill: currentColor;
-            stroke: none;
+            display: block;
+            width: 90px;
+            height: 90px;
+            object-fit: contain;
         }
 
         .campus-video {
@@ -234,8 +241,23 @@
             height: auto;
         }
 
+        .campus-story::before {
+            position: absolute;
+            z-index: 0;
+            inset: 0;
+            background: linear-gradient(
+                to right,
+                var(--color-primary-red) 0%,
+                rgba(219, 31, 50, 0.95) 32%,
+                rgba(219, 31, 50, 0) 70%
+            );
+            content: "";
+            pointer-events: none;
+        }
+
         .campus-story-text {
             position: absolute;
+            z-index: 1;
             top: 50%;
             left: 3.5%;
             width: 35%;
@@ -273,7 +295,7 @@
             padding: 14px 32px;
             border: 0;
             border-radius: 8px 8px 0 0;
-            background: #92201f;
+            background: var(--color-primary-red);
             color: rgba(255,255,255,0.55);
             font-size: clamp(16px, 1.8vw, 24px);
             font-weight: 800;
@@ -289,7 +311,7 @@
         }
 
         .facility-gallery-tab:focus-visible {
-            outline: 3px solid #142b70;
+            outline: 3px solid var(--color-primary-red);
             outline-offset: 3px;
         }
 
@@ -365,7 +387,7 @@
         }
 
         .gallery-thumbs .swiper-slide-thumb-active {
-            opacity: 0.72;
+            opacity: 1;
         }
 
         .gallery-thumbs .swiper-slide img {
@@ -543,7 +565,7 @@
             padding: 12px 18px;
             border: 0;
             border-radius: 8px 8px 0 0;
-            background: #92201f;
+            background: var(--color-primary-red);
             color: rgba(255,255,255,0.65);
             font-size: clamp(14px, 1.5vw, 20px);
             font-weight: 800;
@@ -558,7 +580,7 @@
         }
 
         .practice-gallery-tab:focus-visible {
-            outline: 3px solid #142b70;
+            outline: 3px solid var(--color-primary-red);
             outline-offset: 3px;
         }
 
@@ -631,7 +653,7 @@
             height: 100%;
             overflow: hidden;
             border-radius: 10px;
-            opacity: 0.75;
+            opacity: 1;
             cursor: pointer;
             transition: opacity 0.2s;
         }
@@ -664,12 +686,12 @@
         .library-gallery {
             position: relative;
             isolation: isolate;
-            width: min(96%, 1338px);
+            width: min(100%, 1338px);
             margin: 0 auto 36px;
             padding: 20px 0;
             overflow: hidden;
             color: #ffffff;
-            background: #a92c31;
+            background: var(--color-primary-red);
         }
 
         .library-gallery::before {
@@ -677,8 +699,8 @@
             z-index: -1;
             inset: -5px;
             background:
-                linear-gradient(rgba(180, 39, 45, 0.78), rgba(180, 39, 45, 0.78)),
-                url("images/19_ALM.png") center / cover no-repeat;
+                linear-gradient(rgba(219, 31, 50, 0.78), rgba(219, 31, 50, 0.78)),
+                url("images/6. TIỆN ÍCH/THƯ VIỆN/75.png") center / cover no-repeat;
             filter: blur(3px);
             content: "";
         }
@@ -689,7 +711,7 @@
 
         .library-gallery-heading h2 {
             margin: 0 0 4px;
-            font-size: clamp(28px, 5vw, 48px);
+            font-size: clamp(30px, 5.2vw, 50px);
             font-weight: 900;
             line-height: 1.2;
         }
@@ -804,15 +826,30 @@
 
         .dormitory-banner img {
             position: absolute;
+            z-index: 0;
             inset: 0;
             width: 100%;
             height: 100%;
             object-fit: cover;
         }
 
+        .dormitory-banner::after {
+            position: absolute;
+            z-index: 1;
+            inset: 0;
+            background: linear-gradient(
+                to right,
+                var(--color-primary-red) 0%,
+                rgba(219, 31, 50, 0.95) 32%,
+                rgba(219, 31, 50, 0) 70%
+            );
+            content: "";
+            pointer-events: none;
+        }
+
         .dormitory-banner-content {
             position: relative;
-            z-index: 1;
+            z-index: 2;
             width: min(60%, 760px);
             padding: 0 5%;
             color: #ffffff;
@@ -886,6 +923,12 @@
             bottom: 0;
             left: 0;
             padding: 8px 14px;
+            background: linear-gradient(
+                to right,
+                var(--color-primary-red) 0%,
+                rgba(219, 31, 50, 0.9) 35%,
+                rgba(219, 31, 50, 0) 100%
+            );
             color: #ffffff;
             font-size: clamp(14px, 1.8vw, 20px);
             line-height: 1.3;
@@ -1151,7 +1194,7 @@
         }
 
         .topbar-btn-apply {
-            background-color: #ff9800;
+            background-color: var(--color-primary-red);
             color: #ffffff;
             text-decoration: none;
             font-size: 12px;
@@ -1162,7 +1205,7 @@
             display: inline-block;
         }
         .topbar-btn-apply:hover {
-            background-color: #e68a00;
+            background-color: var(--color-primary-red);
         }
 
         .topbar-link {
@@ -1191,7 +1234,7 @@
             display: inline-flex;
             align-items: center;
             gap: 5px;
-            background: #9b111e;
+            background: var(--color-primary-red);
             color: #ffffff;
             font-size: 11px;
             font-weight: 600;
@@ -1208,7 +1251,7 @@
             border-radius: 2px;
         }
         .lang-pill.active {
-            background: #7d0d18;
+            background: var(--color-primary-red);
         }
 
         /* ========================================= */
@@ -1342,7 +1385,7 @@
 
         .vl-drop-link {
             text-decoration: none;
-            color: #1a1a1a;
+            color: var(--color-text-black);
             font-size: 14px;
             padding: 12px 20px;
             display: flex;
@@ -1437,7 +1480,7 @@
 
         .vl-mega-courses { display: flex; gap: 20px; padding: 25px 20px;}
         .vl-course-col { flex: 1; }
-        .vl-course-title { display: flex; align-items: center; color: #db1f32; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid #ffebeb; margin-top: 15px; line-height: 1.3;}
+        .vl-course-title { display: flex; align-items: center; color: #db1f32; font-size: 12px; font-weight: 700; text-transform: uppercase; margin-bottom: 12px; padding-bottom: 6px; border-bottom: 1px solid rgba(219, 31, 50, 0.12); margin-top: 15px; line-height: 1.3;}
         .vl-course-title:first-child { margin-top: 0; }
         .vl-course-icon { width: 18px; height: 18px; margin-right: 8px; object-fit: contain; flex-shrink: 0;}
         .vl-course-list { list-style: none; padding: 0; margin: 0; }
@@ -1527,7 +1570,7 @@
 
         .btn-hotline-pill {
             display: inline-block;
-            background-color: #0e1f68;
+            background-color: var(--color-primary-red);
             color: #ffffff;
             font-size: 14px;
             font-weight: 800;
@@ -1538,7 +1581,7 @@
             transition: background 0.2s, transform 0.2s;
         }
         .btn-hotline-pill:hover {
-            background-color: #08154a;
+            background-color: var(--color-primary-red);
             transform: translateY(-1px);
         }
 
@@ -1572,7 +1615,7 @@
             place-items: center;
             border: 2px solid #db1f32;
             border-radius: 50%;
-            background: #0e1f68;
+            background: var(--color-primary-red);
             color: #ffffff;
             cursor: pointer;
             opacity: 0;
@@ -1588,7 +1631,7 @@
         }
 
         .back-to-top:hover {
-            background: #08154a;
+            background: var(--color-primary-red);
         }
 
         .back-to-top:focus-visible {
@@ -1745,261 +1788,9 @@
 </head>
 <body>
 
-    <!-- ========================================= -->
-    <!-- 1. THANH TOPBAR PHÍA TRÊN CÙNG            -->
-    <!-- ========================================= -->
-    <header class="vl-topbar">
-        <div class="vl-topbar-inner">
-            <a href="https://xettuyen.vanlangsaigon.edu.vn/" target="_blank" class="topbar-btn-apply">Đăng ký xét tuyển</a>
-            <span class="topbar-sep">|</span>
-            <a href="#" class="topbar-link">Liên hệ</a>
-            <span class="topbar-sep">|</span>
-            <div class="topbar-lang-pills">
-                <a href="#" class="lang-pill active">
-                    <img src="https://flagcdn.com/w20/vn.png" alt="VN"> Vietnamese
-                </a>
-                <a href="#" class="lang-pill">
-                    <img src="https://flagcdn.com/w20/gb.png" alt="GB"> English
-                </a>
-            </div>
-        </div>
-    </header>
-
-    <!-- ========================================= -->
-    <!-- 2. THANH MENU CHÍNH VÀ LOGO               -->
-    <!-- ========================================= -->
-    <header class="vl-nav-wrapper">
-        <nav class="vl-nav-container">
-        <!-- LOGO BÊN TRÁI -->
-        <a href="#" class="vl-logo-link">
-            <img src="https://lh3.googleusercontent.com/d/1ds9t7cTe0LAdCJpcDJXFkANO-rHoiOvK" alt="Văn Lang Sài Gòn" class="vl-logo-img">
-        </a>
-        
-        <!-- NÚT HAMBURGER DÀNH CHO MOBILE -->
-        <div class="vl-mobile-toggle">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-
-        <ul class="vl-menu">
-            <!-- 1. GIỚI THIỆU -->
-            <li class="vl-menu-item dropdown-basic">
-                <a class="vl-menu-link">Giới thiệu <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-dropdown">
-                    <ul class="vl-drop-list">
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/cao-dang-van-lang-sai-gon/" class="vl-drop-link"><span class="vl-drop-text">Giới thiệu VLSC</span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/gioi-thieu-cao-dang-van-lang-sai-gon/" class="vl-drop-link"><span class="vl-drop-text">Ban Giám Hiệu</span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/cong-khai-giao-duc/" class="vl-drop-link"><span class="vl-drop-text">Công khai giáo dục</span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/chuyen-tham-quan-thuc-te-ao-cao-dang-van-lang-sai-gon/" class="vl-drop-link"><span class="vl-drop-text">Khám phá 360 Virtual Tour <span class="vl-badge-new">NEW</span></span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/co-so-vat-chat/" class="vl-drop-link"><span class="vl-drop-text">Cơ sở vật chất <span class="vl-badge-new">NEW</span></span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/flipbook/vlsc-brochure-2026/" class="vl-drop-link"><span class="vl-drop-text">Brochure 2026 - 24 tháng sẵn sàng bước ra thế giới</span></a></li>
-                    </ul>
-                </div>
-            </li>
-
-            <!-- 2. TIN TỨC -->
-            <li class="vl-menu-item">
-                <a class="vl-menu-link">Tin tức <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-mega-menu vl-mega-news">
-                    <a href="https://vanlangsaigon.edu.vn/goc-nhin-bao-chi/" class="vl-news-card">
-                        <img src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" class="vl-news-img" alt="Góc nhìn báo chí">
-                        <div class="vl-news-title">Góc nhìn báo chí</div>
-                    </a>
-                    <a href="https://vanlangsaigon.edu.vn/goc-nhin-doanh-nghiep/" class="vl-news-card">
-                        <img src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" class="vl-news-img" alt="Góc nhìn Doanh nghiệp">
-                        <div class="vl-news-title">Góc nhìn Doanh nghiệp</div>
-                    </a>
-                    <a href="https://vanlangsaigon.edu.vn/su-kien/" class="vl-news-card">
-                        <img src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" class="vl-news-img" alt="Sự kiện VLSC">
-                        <div class="vl-news-title">Sự kiện VLSC</div>
-                    </a>
-                    <a href="https://vanlangsaigon.edu.vn/thong-bao/" class="vl-news-card">
-                        <img src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" class="vl-news-img" alt="Thông báo">
-                        <div class="vl-news-title">Thông báo</div>
-                    </a>
-                </div>
-            </li>
-
-            <!-- 3. TUYỂN SINH -->
-            <li class="vl-menu-item dropdown-basic">
-                <a class="vl-menu-link">Tuyển sinh <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-dropdown">
-                    <ul class="vl-drop-list">
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/tuyen-sinh/" class="vl-drop-link"><span class="vl-drop-text">Tin Tuyển sinh</span></a></li>
-                        <li class="vl-drop-item"><a href="https://xettuyen.vanlangsaigon.edu.vn/" class="vl-drop-link"><span class="vl-drop-text">Đăng ký xét tuyển <span class="vl-badge-new">NEW</span></span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/hoc-phi-va-hoc-bong-nam-2025/" class="vl-drop-link"><span class="vl-drop-text">Học phí - Học bổng <span class="vl-badge-new">NEW</span></span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/quy-trinh-nhap-hoc-cao-dang-van-lang-sai-gon/" class="vl-drop-link"><span class="vl-drop-text">Hướng dẫn nhập học</span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/quy-che-tuyen-sinh/" class="vl-drop-link"><span class="vl-drop-text">Quy chế tuyển sinh</span></a></li>
-                        <li class="vl-drop-item"><a href="https://vanlangsaigon.edu.vn/tuyen-sinh-quoc-te/" class="vl-drop-link"><span class="vl-drop-text">Tuyển sinh quốc tế</span></a></li>
-                    </ul>
-                </div>
-            </li>
-
-            <!-- 4. NGÀNH ĐÀO TẠO -->
-            <li class="vl-menu-item">
-                <a class="vl-menu-link">Ngành đào tạo <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-mega-menu vl-mega-courses">
-                    <!-- Cột 1 -->
-                    <div class="vl-course-col">
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            KINH TẾ - QUẢN TRỊ
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Quản trị kinh doanh</a></li>
-                            <li class="vl-course-item"><a href="#">Kinh doanh thương mại</a></li>
-                            <li class="vl-course-item"><a href="#">Thương mại điện tử</a></li>
-                            <li class="vl-course-item"><a href="#">Tài chính ngân hàng</a></li>
-                            <li class="vl-course-item"><a href="#">QTKD Bất động sản</a></li>
-                            <li class="vl-course-item"><a href="#">Quản trị nhân sự</a></li>
-                            <li class="vl-course-item"><a href="#">Quản trị văn phòng (Thư ký Y khoa)</a></li>
-                            <li class="vl-course-item"><a href="#">Kế toán</a></li>
-                            <li class="vl-course-item"><a href="#">Quản lý công nghiệp</a></li>
-                            <li class="vl-course-item"><a href="#">CN Logistic</a></li>
-                        </ul>
-                    </div>
-                    
-                    <!-- Cột 2 -->
-                    <div class="vl-course-col">
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            CÔNG NGHỆ - THIẾT KẾ
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Công nghệ thông tin</a></li>
-                            <li class="vl-course-item"><a href="#">Công nghệ thông tin (UDPM)</a></li>
-                            <li class="vl-course-item"><a href="#">Công nghệ AI</a></li>
-                            <li class="vl-course-item"><a href="#">Công nghệ bán dẫn</a></li>
-                            <li class="vl-course-item"><a href="#">Công nghệ ô tô</a></li>
-                            <li class="vl-course-item"><a href="#">Thiết kế đồ hoạ</a></li>
-                            <li class="vl-course-item"><a href="#">Đồ hoạ đa phương tiện</a></li>
-                            <li class="vl-course-item"><a href="#">Thiết kế nội thất</a></li>
-                            <li class="vl-course-item"><a href="#">Quản lý xây dựng</a></li>
-                        </ul>
-                    </div>
-                    
-                    <!-- Cột 3 -->
-                    <div class="vl-course-col">
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            TRUYỀN THÔNG - MARKETING
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Marketing</a></li>
-                            <li class="vl-course-item"><a href="#">CN Digital Marketing</a></li>
-                            <li class="vl-course-item"><a href="#">Quan hệ công chúng</a></li>
-                            <li class="vl-course-item"><a href="#">Truyền thông đa phương tiện</a></li>
-                        </ul>
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            NGÔN NGỮ
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Tiếng Anh</a></li>
-                            <li class="vl-course-item"><a href="#">Tiếng Nhật</a></li>
-                            <li class="vl-course-item"><a href="#">Tiếng Hàn Quốc</a></li>
-                            <li class="vl-course-item"><a href="#">Tiếng Đức</a></li>
-                            <li class="vl-course-item"><a href="#">Tiếng Trung Quốc</a></li>
-                            <li class="vl-course-item"><a href="#">Tiếng Việt và Văn hoá Việt Nam</a></li>
-                        </ul>
-                    </div>
-                    
-                    <!-- Cột 4 -->
-                    <div class="vl-course-col">
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            DU LỊCH - KHÁCH SẠN - NHÀ HÀNG
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Quản trị dịch vụ du lịch và lữ hành</a></li>
-                            <li class="vl-course-item"><a href="#">Quản trị khách sạn</a></li>
-                            <li class="vl-course-item"><a href="#">Quản trị nhà hàng và Dịch vụ ăn uống</a></li>
-                            <li class="vl-course-item"><a href="#">Kỹ thuật pha chế đồ uống</a></li>
-                        </ul>
-                        <div class="vl-course-title">
-                            <img class="vl-course-icon" src="https://lh3.googleusercontent.com/d/1CqSmD2U5wAvm3tTDPTmlWqykr_1w-IBA" alt="icon">
-                            SỨC KHOẺ & SẮC ĐẸP
-                        </div>
-                        <ul class="vl-course-list">
-                            <li class="vl-course-item"><a href="#">Chăm sóc sắc đẹp</a></li>
-                            <li class="vl-course-item"><a href="#">Kỹ thuật tạo mẫu tóc</a></li>
-                            <li class="vl-course-item"><a href="#">Vật lý trị liệu và phục hồi chức năng</a></li>
-                            <li class="vl-course-item"><a href="#">Y học cổ truyền</a></li>
-                            <li class="vl-course-item"><a href="#">Điều dưỡng (CN Nha khoa)</a></li>
-                        </ul>
-                    </div>
-                </div>
-            </li>
-
-            <!-- 5. ĐÀO TẠO -->
-            <li class="vl-menu-item dropdown-basic">
-                <a class="vl-menu-link">Đào tạo <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-dropdown">
-                    <ul class="vl-drop-list">
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Quy chế - Quy định</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Biểu mẫu đào tạo</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Hướng dẫn đăng nhập Email</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Kế hoạch đào tạo</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Năm học 2025 - 2026</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Năm học 2024 - 2025</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Năm học 2023 - 2024</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Năm học 2022 - 2023</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Năm học 2021 - 2022</span></a></li>
-                    </ul>
-                </div>
-            </li>
-
-            <!-- 6. SINH VIÊN -->
-            <li class="vl-menu-item">
-                <a class="vl-menu-link">Sinh viên <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-mega-menu vl-mega-student">
-                    <div class="vl-student-cols">
-                        <ul class="vl-drop-list vl-student-col">
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Quy chế - Quy định</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Sinh viên cần biết</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Thành tựu sinh viên</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Giải thưởng</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Dự án sinh viên</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Hoạt động sinh viên</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Phong trào</span></a></li>
-                        </ul>
-                        <ul class="vl-drop-list vl-student-col">
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Trải nghiệm sinh viên <span class="vl-badge-new">NEW</span></span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Cơ hội quốc tế</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Kiến tập - Thực tập</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Việc làm sinh viên</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Sổ tay sinh viên</span></a></li>
-                            <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Biểu mẫu sinh viên</span></a></li>
-                        </ul>
-                    </div>
-                    <div class="vl-student-img-wrap">
-                        <img src="https://i.ibb.co/dsQRbcp2/11-removebg-preview.png" class="vl-student-img" alt="Sinh viên">
-                    </div>
-                </div>
-            </li>
-
-            <!-- 7. HÀNH CHÍNH -->
-            <li class="vl-menu-item dropdown-basic">
-                <a class="vl-menu-link">Hành chính <svg viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></a>
-                <div class="vl-dropdown vl-dropdown-right" style="min-width: 290px;">
-                    <ul class="vl-drop-list">
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Văn bản trường</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Nội quy - Quy định - Quyết định</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Quy trình nhân sự</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link indented"><span class="vl-drop-text">Thông báo</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Biểu mẫu</span></a></li>
-                        <li class="vl-drop-item"><a href="#" class="vl-drop-link"><span class="vl-drop-text">Tin tuyển dụng</span></a></li>
-                    </ul>
-                </div>
-            </li>
-        </ul>
-        </nav>
-    </header>
-
     <main class="main-content">
         <section class="hero-banner" aria-label="Cơ sở vật chất Văn Lang Sài Gòn">
-            <img src="images/01_AC.png" alt="Cơ sở vật chất hiện đại của Văn Lang Sài Gòn" class="hero-banner-image">
+            <img src="images/1. BÌA.png" alt="Cơ sở vật chất hiện đại của Văn Lang Sài Gòn" class="hero-banner-image">
             <div class="hero-banner-content">
                 <h1 class="hero-banner-title">
                     CƠ SỞ VẬT CHẤT
@@ -2020,28 +1811,15 @@
             <div class="campus-stats">
                 <article class="campus-stat">
                     <h2 class="campus-stat-value">500.000 m<sup>2</sup></h2>
-                    <svg class="campus-stat-icon" viewBox="0 0 64 64" aria-hidden="true">
-                        <path d="m8 26 12-8 12 4 12-6 12 8-10 3-8 12-14-2-10 8z"></path>
-                        <path d="m8 26 6 27 20-9 14-2 8-22"></path>
-                        <path d="m14 53 5-12 11-2 8-12 12-3"></path>
-                        <path d="M25 14c0-5 4-9 9-9s9 4 9 9c0 7-9 17-9 17s-9-10-9-17z"></path>
-                        <circle cx="34" cy="14" r="3" class="icon-fill"></circle>
-                    </svg>
+                    <img class="campus-stat-icon" src="images/2. MỞ ĐẦU/10.png" alt="" aria-hidden="true">
                 </article>
                 <article class="campus-stat">
                     <h2 class="campus-stat-value">06 tòa nhà</h2>
-                    <svg class="campus-stat-icon" viewBox="0 0 64 64" aria-hidden="true">
-                        <path d="M7 58h50M12 58V23h10v35M22 58V8h20v50M42 58V18h10v40"></path>
-                        <path d="M16 29h2m-2 8h2m-2 8h2m-2 8h2m11-39h2m7 0h2m-11 8h2m7 0h2m-11 8h2m7 0h2m-11 8h2m7 0h2m-11 8h2m7 0h2m11-17h2m-2 8h2m-2 8h2"></path>
-                        <path d="M5 31h7M52 27h7"></path>
-                    </svg>
+                    <img class="campus-stat-icon" src="images/2. MỞ ĐẦU/11.png" alt="" aria-hidden="true">
                 </article>
                 <article class="campus-stat">
                     <h2 class="campus-stat-value">100+ phòng học</h2>
-                    <svg class="campus-stat-icon" viewBox="0 0 64 64" aria-hidden="true">
-                        <path d="M32 17c-6-6-14-8-23-8v35c9 0 17 2 23 8 6-6 14-8 23-8V9c-9 0-17 2-23 8z"></path>
-                        <path d="M32 17v35M14 17c5 1 9 3 12 6m-12 2c5 1 9 3 12 6m-12 2c5 1 9 3 12 6m24-22c-5 1-9 3-12 6m12 2c-5 1-9 3-12 6m12 2c-5 1-9 3-12 6M10 58h44M14 63h36"></path>
-                    </svg>
+                    <img class="campus-stat-icon" src="images/2. MỞ ĐẦU/12.png" alt="" aria-hidden="true">
                 </article>
             </div>
             <div class="campus-video">
@@ -2049,7 +1827,7 @@
             </div>
         </section>
         <section class="campus-story" aria-label="Không gian học tập tại Văn Lang Sài Gòn">
-            <img src="images/02_AC2.png" alt="Không gian kiến trúc và khuôn viên Trường Cao đẳng Văn Lang Sài Gòn" class="campus-story-image">
+            <img src="images/1. BÌA.png" alt="Không gian kiến trúc và khuôn viên Trường Cao đẳng Văn Lang Sài Gòn" class="campus-story-image">
             <p class="campus-story-text"><strong>Tại Cao đẳng Văn Lang Sài Gòn,</strong> mỗi không gian học tập đều được đầu tư để trở thành nơi khơi nguồn sáng tạo và nuôi dưỡng ước mơ của sinh viên.</p>
         </section>
         <section class="facility-gallery" aria-label="Thư viện hình ảnh cơ sở vật chất">
@@ -2062,10 +1840,12 @@
                 <div class="gallery-wrapper" data-gallery="Khuôn viên">
                     <div class="swiper gallery-main">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide"><img src="images/03_KV1.png" alt="Khuôn viên Văn Lang Sài Gòn - tòa nhà chính"></div>
-                            <div class="swiper-slide"><img src="images/04_KV2.png" alt="Khuôn viên Văn Lang Sài Gòn - tòa nhà giữa cây xanh"></div>
-                            <div class="swiper-slide"><img src="images/05_KV3.png" alt="Khuôn viên Văn Lang Sài Gòn - đài phun nước"></div>
-                            <div class="swiper-slide"><img src="images/06_KV4.png" alt="Khuôn viên Văn Lang Sài Gòn - khu nhà tròn"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/580969706_873007838575748_3456575104263322914_n.jpg" alt="Khuôn viên Văn Lang Sài Gòn - tòa nhà chính"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/ChatGPT Image Jul 9, 2026, 10_13_36 AM.png" alt="Khuôn viên Văn Lang Sài Gòn - tòa nhà giữa cây xanh"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/vibe 22.8-19.jpg" alt="Khuôn viên Văn Lang Sài Gòn - đài phun nước"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/vibe-8.jpg" alt="Khuôn viên Văn Lang Sài Gòn - khu nhà tròn"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/Vibe_03102026-37.jpg" alt="Khuôn viên Văn Lang Sài Gòn - khu nhà tròn"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHUÔN VIÊN/Vibe_03102026-57.jpg" alt="Khuôn viên Văn Lang Sài Gòn - khu nhà tròn"></div>                        
                         </div>
                         <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh tiếp theo"></div>
                         <div class="swiper-button-prev gallery-nav-btn" aria-label="Ảnh trước"></div>
@@ -2077,10 +1857,11 @@
                 <div class="gallery-wrapper" data-gallery="Hội trường" hidden>
                     <div class="swiper gallery-main">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide"><img src="images/07_HT1.png" alt="Hội trường Văn Lang Sài Gòn - khán phòng"></div>
-                            <div class="swiper-slide"><img src="images/08_HT2.png" alt="Hội trường Văn Lang Sài Gòn - sân khấu sự kiện"></div>
-                            <div class="swiper-slide"><img src="images/09_HT3.png" alt="Hội trường Văn Lang Sài Gòn - khán phòng tầng lửng"></div>
-                            <div class="swiper-slide"><img src="images/10_HT4.png" alt="Hội trường Văn Lang Sài Gòn - khán phòng đa năng"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/HỘI TRƯỜNG/1. THUMBNAIL WEB 800X520 (5).jpg" alt="Hội trường Văn Lang Sài Gòn - khán phòng"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/HỘI TRƯỜNG/1. THUMBNAIL WEB 800X520.png" alt="Hội trường Văn Lang Sài Gòn - sân khấu sự kiện"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/HỘI TRƯỜNG/n2t1.png" alt="Hội trường Văn Lang Sài Gòn - khán phòng tầng lửng"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/HỘI TRƯỜNG/vlu-pr-yan-a.jpg" alt="Hội trường Văn Lang Sài Gòn - khán phòng đa năng"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/HỘI TRƯỜNG/vluhall19-2809.jpg" alt="Hội trường Văn Lang Sài Gòn - khán phòng đa năng"></div>                        
                         </div>
                         <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh tiếp theo"></div>
                         <div class="swiper-button-prev gallery-nav-btn" aria-label="Ảnh trước"></div>
@@ -2092,10 +1873,14 @@
                 <div class="gallery-wrapper" data-gallery="Khu thể thao đa năng" hidden>
                     <div class="swiper gallery-main">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide"><img src="images/11_KTT1.png" alt="Khu thể thao đa năng - sân bóng rổ trong nhà"></div>
-                            <div class="swiper-slide"><img src="images/12_KTT2.png" alt="Khu thể thao đa năng - khu tập luyện ngoài trời"></div>
-                            <div class="swiper-slide"><img src="images/13_KTT3.png" alt="Khu thể thao đa năng - phòng tập thể hình"></div>
-                            <div class="swiper-slide"><img src="images/14_KTT4.png" alt="Khu thể thao đa năng - hoạt động bóng rổ"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/482114150_670405988835935_8961448129039626746_n.jpg" alt="Khu thể thao đa năng - sân bóng rổ trong nhà"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/482205744_670405785502622_1906930959281408747_n.jpg" alt="Khu thể thao đa năng - khu tập luyện ngoài trời"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/482216812_670406055502595_6449429345629210288_n.jpg" alt="Khu thể thao đa năng - phòng tập thể hình"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/482267036_670405998835934_7194339024090132171_n.jpg" alt="Khu thể thao đa năng - hoạt động bóng rổ"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/68.png" alt="Khu thể thao đa năng - sân bóng rổ trong nhà"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/69.png" alt="Khu thể thao đa năng - khu tập luyện ngoài trời"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/70.png" alt="Khu thể thao đa năng - phòng tập thể hình"></div>
+                            <div class="swiper-slide"><img src="images/3. CSVC TỔNG QUAN/KHU THỂ THAO/71.png" alt="Khu thể thao đa năng - hoạt động bóng rổ"></div>                        
                         </div>
                         <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh tiếp theo"></div>
                         <div class="swiper-button-prev gallery-nav-btn" aria-label="Ảnh trước"></div>
@@ -2122,10 +1907,19 @@
             <div class="swiper classroom-slider">
                 <div class="swiper-wrapper">
                     <div class="swiper-slide">
-                        <img src="images/07_HT1.png" alt="Không gian hội trường Trường Cao đẳng Văn Lang Sài Gòn">
+                        <img src="images/4. PHÒNG HỌC CHUẨN QUỐC TẾ/481100664_670406025502598_2469493173688789652_n.jpg" alt="Không gian hội trường Trường Cao đẳng Văn Lang Sài Gòn">
                     </div>
                     <div class="swiper-slide">
-                        <img src="images/08_HT2.png" alt="Sự kiện tại hội trường Trường Cao đẳng Văn Lang Sài Gòn">
+                        <img src="images/4. PHÒNG HỌC CHUẨN QUỐC TẾ/Gemini_Generated_Image_nj3ua0nj3ua0nj3u.png" alt="Sự kiện tại hội trường Trường Cao đẳng Văn Lang Sài Gòn">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/4. PHÒNG HỌC CHUẨN QUỐC TẾ/z6582980996561_e55d993c3efe677c17361a49d3a97dc5.jpg" alt="Sự kiện tại hội trường Trường Cao đẳng Văn Lang Sài Gòn">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/4. PHÒNG HỌC CHUẨN QUỐC TẾ/DSC06079.png" alt="Sự kiện tại hội trường Trường Cao đẳng Văn Lang Sài Gòn">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="images/4. PHÒNG HỌC CHUẨN QUỐC TẾ/DSC06134.png" alt="Sự kiện tại hội trường Trường Cao đẳng Văn Lang Sài Gòn">
                     </div>
                 </div>
                 <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh phòng học tiếp theo"></div>
@@ -2147,10 +1941,14 @@
                 <div class="practice-gallery-content" data-practice-content="hospitality">
                     <div class="swiper practice-gallery-slider">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide"><img src="images/15_DLKS1.png" alt="Phòng khách sạn thực hành với giường lớn"></div>
-                            <div class="swiper-slide"><img src="images/16_DLKS2.png" alt="Khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
-                            <div class="swiper-slide"><img src="images/17_DLKS3.png" alt="Phòng khách sạn thực hành với hai giường"></div>
-                            <div class="swiper-slide"><img src="images/18_DLKS4.png" alt="Phòng thực hành du lịch với quầy mô phỏng"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-1-2.jpg" alt="Phòng khách sạn thực hành với giường lớn"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-2-2.jpg" alt="Khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-3-2.jpg" alt="Phòng khách sạn thực hành với hai giường"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-4.jpg" alt="Phòng thực hành du lịch với quầy mô phỏng"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-5.jpg" alt="Phòng khách sạn thực hành với giường lớn"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-6.jpg" alt="Khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-7.jpg" alt="Phòng khách sạn thực hành với hai giường"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-8.jpg" alt="Phòng thực hành du lịch với quầy mô phỏng"></div>                        
                         </div>
                         <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh thực hành tiếp theo"></div>
                         <div class="swiper-button-prev gallery-nav-btn" aria-label="Ảnh thực hành trước"></div>
@@ -2158,10 +1956,14 @@
                     </div>
                     <div class="swiper practice-gallery-thumbs" aria-label="Chọn ảnh du lịch - khách sạn">
                         <div class="swiper-wrapper">
-                            <div class="swiper-slide"><img src="images/15_DLKS1.png" alt="Xem phòng khách sạn thực hành với giường lớn"></div>
-                            <div class="swiper-slide"><img src="images/16_DLKS2.png" alt="Xem khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
-                            <div class="swiper-slide"><img src="images/17_DLKS3.png" alt="Xem phòng khách sạn thực hành với hai giường"></div>
-                            <div class="swiper-slide"><img src="images/18_DLKS4.png" alt="Xem phòng thực hành du lịch với quầy mô phỏng"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-1-2.jpg" alt="Xem phòng khách sạn thực hành với giường lớn"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-2-2.jpg" alt="Xem khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-3-2.jpg" alt="Xem phòng khách sạn thực hành với hai giường"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-4.jpg" alt="Xem phòng thực hành du lịch với quầy mô phỏng"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-5.jpg" alt="Xem phòng khách sạn thực hành với giường lớn"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-6.jpg" alt="Xem khu vực bàn làm việc trong phòng khách sạn thực hành"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-7.jpg" alt="Xem phòng khách sạn thực hành với hai giường"></div>
+                            <div class="swiper-slide"><img src="images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-8.jpg" alt="Xem phòng thực hành du lịch với quầy mô phỏng"></div>                        
                         </div>
                     </div>
                 </div>
@@ -2175,9 +1977,13 @@
             </div>
             <div class="swiper library-gallery-slider" aria-label="Hình ảnh không gian thư viện">
                 <div class="swiper-wrapper">
-                    <div class="swiper-slide"><img src="images/20_KGTV1.png" alt="Khu đọc sách giữa các kệ sách"></div>
-                    <div class="swiper-slide"><img src="images/21_KGTV2.png" alt="Khu thư viện với sofa và không gian tự học"></div>
-                    <div class="swiper-slide"><img src="images/22_KGTV3.png" alt="Khu tự học với bàn dài và ghế màu cam"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/74.png" alt="Khu tự học chung với bàn dài và ghế màu cam"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/75.png" alt="Dãy bàn dài và ghế ngồi trong thư viện"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/76.png" alt="Không gian đọc sách giữa các kệ sách"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/77.png" alt="Bàn học và khu vực ngồi trong thư viện"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/78.png" alt="Lối đi giữa các kệ sách thư viện"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/79.png" alt="Khu tự học với ghế sofa màu sắc"></div>
+                    <div class="swiper-slide"><img src="images/6. TIỆN ÍCH/THƯ VIỆN/80.png" alt="Khu vực kệ sách và chỗ ngồi trong thư viện"></div>
                 </div>
                 <div class="swiper-button-next gallery-nav-btn" aria-label="Ảnh thư viện tiếp theo"></div>
                 <div class="swiper-button-prev gallery-nav-btn" aria-label="Ảnh thư viện trước"></div>
@@ -2186,7 +1992,7 @@
         </section>
         <section class="dormitory-section" aria-labelledby="dormitory-title">
             <header class="dormitory-banner">
-                <img src="images/23_AC3.png" alt="" aria-hidden="true">
+                <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/PHAN HUY ÍCH/ChatGPT Image 15_53_19 26 thg 5, 2026.png" alt="" aria-hidden="true">
                 <div class="dormitory-banner-content">
                     <h2 id="dormitory-title">KÝ TÚC XÁ TIỆN NGHI</h2>
                     <p>Ký túc xá hiện đại, hệ thống an ninh 24/7 mang đến không gian sống thoải mái và an toàn cho sinh viên</p>
@@ -2195,29 +2001,29 @@
             <div class="dormitory-gallery">
                 <div class="dormitory-gallery-row">
                     <figure class="dormitory-photo">
-                        <img src="images/24_KTX1.png" alt="Phòng ở ký túc xá Đặng Thùy Trâm">
+                        <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/ĐẶNG THÙY TRÂM/364765126_248323814788136_575371630873223786_n.jpg" alt="Giường tầng trong phòng ở ký túc xá Đặng Thùy Trâm">
                         <figcaption class="dormitory-photo-caption">Ký túc xá Đặng Thùy Trâm</figcaption>
                     </figure>
                     <div class="dormitory-photo-stack">
                         <figure class="dormitory-photo">
-                            <img src="images/25_KTX2.png" alt="Khu bếp và sinh hoạt chung tại ký túc xá">
+                            <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/ĐẶNG THÙY TRÂM/CSVC kí túc xá -1.JPG" alt="Khu giặt sấy tại ký túc xá Đặng Thùy Trâm">
                         </figure>
                         <figure class="dormitory-photo">
-                            <img src="images/26_KTX3.png" alt="Khu giặt sấy tại ký túc xá">
+                            <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/ĐẶNG THÙY TRÂM/csvc-1.jpg" alt="Khu tiện ích tại ký túc xá Đặng Thùy Trâm">
                         </figure>
                     </div>
                 </div>
                 <div class="dormitory-gallery-row dormitory-gallery-row-reverse">
                     <div class="dormitory-photo-stack">
                         <figure class="dormitory-photo">
-                            <img src="images/26_KTX4.png" alt="Khu tự học trong ký túc xá">
+                            <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/PHAN HUY ÍCH/ChatGPT Image 15_56_06 26 thg 5, 2026.png" alt="Khu tự học và kệ sách tại ký túc xá Phan Huy Ích">
                         </figure>
                         <figure class="dormitory-photo">
-                            <img src="images/27_KTX5.png" alt="Giường tầng và tủ đồ tại ký túc xá">
+                            <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/PHAN HUY ÍCH/csvc 2026-110.JPG" alt="Không gian phòng ở tại ký túc xá Phan Huy Ích">
                         </figure>
                     </div>
                     <figure class="dormitory-photo">
-                        <img src="images/28_KTX6.png" alt="Phòng ở ký túc xá Phan Huy Ích">
+                        <img src="images/6. TIỆN ÍCH/KÝ TÚC XÁ/PHAN HUY ÍCH/ChatGPT Image 15_53_19 26 thg 5, 2026.png" alt="Phòng ở với giường tầng tại ký túc xá Phan Huy Ích">
                         <figcaption class="dormitory-photo-caption">Ký túc xá Phan Huy Ích</figcaption>
                     </figure>
                 </div>
@@ -2229,111 +2035,12 @@
         </section>
     </main>
 
-    <!-- ============================================================== -->
-    <!-- 8. FOOTER CHÍNH - THUẦN CODE & LOGOS (THEO ẢNH MỚI BẠN GỬI)    -->
-    <!-- ============================================================== -->
-    <footer class="vl-footer">
-        <div class="vl-footer-inner">
-            <!-- Cột 1: Đơn vị cùng hệ thống & Logos -->
-            <div class="footer-col-1">
-                <h4 class="footer-heading">Đơn vị cùng hệ thống</h4>
-                <div class="footer-divider-line"></div>
-                
-                <!-- Logo chính: VANLANG UNIVERSITY -->
-                <div class="vlu-main-logo">
-                    <img src="images/VLU_Logo_Final_VLU_logo ngang_Eng_White.png" alt="VANLANG UNIVERSITY" class="img-vlu">
-                </div>
-                
-                <!-- 3 Logo phụ phía dưới: ĐH KT BD, UPD, UTS -->
-                <div class="footer-sub-logos">
-                    <img src="images/LOGO ĐẠI HỌC KT BD.png" alt="Đại học Kinh tế Bình Dương" class="sub-logo round">
-                    <img src="images/LOGO UPD.png" alt="UPD" class="sub-logo">
-                    <img src="images/LOGO UTS.png" alt="UTS" class="sub-logo sub-logo-uts">
-                </div>
-            </div>
-
-            <!-- Cột 2: Thông tin liên hệ & Hotline -->
-            <div class="footer-col-2">
-                <h4 class="footer-heading">Đơn vị cùng hệ thống</h4>
-                <div class="footer-divider-line"></div>
-                <p class="footer-contact-line">Địa chỉ: 80/68 Dương Quảng Hàm, Phường An Nhơn, TP.HCM</p>
-                <p class="footer-contact-line">Email: <a href="mailto:tuyensinh@vanlangsaigon.edi.vn" class="footer-link">tuyensinh@vanlangsaigon.edi.vn</a></p>
-                <div class="footer-hotline-wrap">
-                    <a href="tel:0287303999" class="btn-hotline-pill">Hotline: 028 7303 999</a>
-                </div>
-            </div>
-
-            <!-- Cột 3: Bản đồ vị trí Maps -->
-            <div class="footer-col-3">
-                <div class="footer-map-wrapper">
-                    <iframe src="https://www.google.com/maps?q=80%2F68%20%C4%90%C6%B0%E1%BB%9Dng%20D%C6%B0%C6%A1ng%20Qu%E1%BA%A3ng%20H%C3%A0m%2C%20An%20Nh%C6%A1n%2C%20H%E1%BB%93%20Ch%C3%AD%20Minh%20700000&output=embed" title="Bản đồ vị trí Trường Cao Đẳng Văn Lang Sài Gòn tại 80/68 Dương Quảng Hàm, An Nhơn, Hồ Chí Minh" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-                </div>
-            </div>
-        </div>
-    </footer>
-    <button class="back-to-top" type="button" aria-label="Lên đầu trang">
-        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="m6 14 6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
-        </svg>
-    </button>
-
     <!-- ========================================= -->
     <!-- JAVASCRIPT THỰC THI                       -->
     <!-- ========================================= -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', function() {
-            var backToTopButton = document.querySelector('.back-to-top');
-
-            if (backToTopButton) {
-                var updateBackToTopVisibility = function() {
-                    backToTopButton.classList.toggle('is-visible', window.scrollY > 300);
-                };
-
-                window.addEventListener('scroll', updateBackToTopVisibility, { passive: true });
-                updateBackToTopVisibility();
-
-                backToTopButton.addEventListener('click', function() {
-                    window.scrollTo({
-                        top: 0,
-                        behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'
-                    });
-                });
-            }
-
-            var toggleBtn = document.querySelector('.vl-mobile-toggle');
-            var menu = document.querySelector('.vl-menu');
-            var menuItems = document.querySelectorAll('.vl-menu-item');
-
-            if(toggleBtn) {
-                toggleBtn.addEventListener('click', function() {
-                    this.classList.toggle('active');
-                    menu.classList.toggle('active');
-                });
-            }
-
-            menuItems.forEach(function(item) {
-                var link = item.querySelector('.vl-menu-link');
-                var dropdown = item.querySelector('.vl-dropdown, .vl-mega-menu');
-
-                if (link && dropdown) {
-                    link.addEventListener('click', function(e) {
-                        if (window.innerWidth <= 768) {
-                            e.preventDefault(); 
-                            var isActive = item.classList.contains('active');
-
-                            menuItems.forEach(function(otherItem) {
-                                otherItem.classList.remove('active');
-                            });
-
-                            if (!isActive) {
-                                item.classList.add('active');
-                            }
-                        }
-                    });
-                }
-            });
-
             var facilityTabs = document.querySelectorAll('.facility-gallery-tab');
             var facilityPanel = document.querySelector('.facility-gallery-panel');
             var facilityPlaceholder = document.querySelector('.facility-gallery-placeholder');
@@ -2474,44 +2181,105 @@
             var practiceContent = document.querySelector('.practice-gallery-content');
             var practicePlaceholder = document.querySelector('.practice-gallery-placeholder');
             var practiceSlider = document.querySelector('.practice-gallery-slider');
+            var practiceGalleryImages = {
+                hospitality: [
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-1-2.jpg', alt: 'Phòng khách sạn thực hành với giường lớn' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-2-2.jpg', alt: 'Khu vực bàn làm việc trong phòng khách sạn thực hành' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-3-2.jpg', alt: 'Phòng khách sạn thực hành với hai giường' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-4.jpg', alt: 'Phòng thực hành du lịch với quầy mô phỏng' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-5.jpg', alt: 'Phòng khách sạn thực hành với giường lớn' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-6.jpg', alt: 'Khu vực bàn làm việc trong phòng khách sạn thực hành' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-7.jpg', alt: 'Phòng khách sạn thực hành với hai giường' },
+                    { src: 'images/5. KHU THỰC HÀNH/DU LỊCH KHÁCH SẠN/csvc-8.jpg', alt: 'Phòng thực hành du lịch với quầy mô phỏng' }
+                ],
+                automotive: [
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-120.JPG', alt: 'Khu thực hành ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-121.JPG', alt: 'Thiết bị thực hành công nghệ ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-122.JPG', alt: 'Sinh viên thực hành ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-123.JPG', alt: 'Không gian thực hành công nghệ ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-124.JPG', alt: 'Thiết bị đào tạo ngành ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-125.JPG', alt: 'Khu vực thực hành sửa chữa ô tô' },
+                    { src: 'images/5. KHU THỰC HÀNH/Ô TÔ/Copy of Copy of csvc 2026-126.JPG', alt: 'Phòng thực hành công nghệ ô tô' }
+                ],
+                computer: [
+                    { src: 'images/5. KHU THỰC HÀNH/PHÒNG MÁY/Copy of Copy of Copy of DSC06464.JPG', alt: 'Phòng máy tính thực hành' },
+                    { src: 'images/5. KHU THỰC HÀNH/PHÒNG MÁY/Copy of Copy of Copy of LỚP HỌC-15.jpg', alt: 'Sinh viên học tập tại phòng máy' },
+                    { src: 'images/5. KHU THỰC HÀNH/PHÒNG MÁY/Copy of csvc-2.jpg', alt: 'Không gian phòng máy tính' },
+                    { src: 'images/5. KHU THỰC HÀNH/PHÒNG MÁY/Copy of CSVC1.jpg', alt: 'Thiết bị máy tính phục vụ học tập' },
+                    { src: 'images/5. KHU THỰC HÀNH/PHÒNG MÁY/Copy of PHÒNG VR-2.jpg', alt: 'Phòng thực hành công nghệ thực tế ảo' }
+                ],
+                beauty: [
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/1.png', alt: 'Không gian thực hành Hair, Makeup và Spa' },
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/2.jpg', alt: 'Khu vực thực hành làm đẹp' },
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/5.jpg', alt: 'Thiết bị thực hành ngành làm đẹp' },
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/Copy of 3.jpg', alt: 'Phòng thực hành chăm sóc sắc đẹp' },
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/csvc-5.jpg', alt: 'Không gian thực hành Spa' },
+                    { src: 'images/5. KHU THỰC HÀNH/HAIR - MAKEUP - SPA/csvc-6.jpg', alt: 'Khu vực thực hành Hair và Makeup' }
+                ]
+            };
+            var activePracticeGallery = null;
+            var practiceThumbs = null;
             var practiceMainSwiper = null;
 
             if (practiceTabs.length && practicePanel && practiceContent && practiceSlider && typeof Swiper !== 'undefined') {
-                var practiceThumbs = new Swiper('.practice-gallery-thumbs', {
-                    slidesPerView: 3,
-                    spaceBetween: 16,
-                    loop: true,
-                    watchSlidesProgress: true,
-                    breakpoints: {
-                        769: {
-                            slidesPerView: 3,
-                            spaceBetween: 16
-                        },
-                        320: {
-                            slidesPerView: 3,
-                            spaceBetween: 10
-                        }
+                function renderPracticeGallery(practiceKey, practiceLabel) {
+                    if (practiceMainSwiper) {
+                        practiceMainSwiper.destroy(true, true);
+                        practiceThumbs.destroy(true, true);
                     }
-                });
 
-                practiceMainSwiper = new Swiper(practiceSlider, {
-                    loop: true,
-                    autoplay: {
-                        delay: 3000,
-                        disableOnInteraction: false
-                    },
-                    navigation: {
-                        nextEl: practiceSlider.querySelector('.swiper-button-next'),
-                        prevEl: practiceSlider.querySelector('.swiper-button-prev')
-                    },
-                    pagination: {
-                        el: practiceSlider.querySelector('.swiper-pagination'),
-                        clickable: true
-                    },
-                    thumbs: {
-                        swiper: practiceThumbs
-                    }
-                });
+                    var images = practiceGalleryImages[practiceKey];
+                    var mainWrapper = practiceSlider.querySelector('.swiper-wrapper');
+                    var thumbsWrapper = practiceContent.querySelector('.practice-gallery-thumbs .swiper-wrapper');
+
+                    mainWrapper.innerHTML = images.map(function(image) {
+                        return '<div class="swiper-slide"><img src="' + image.src + '" alt="' + image.alt + '"></div>';
+                    }).join('');
+                    thumbsWrapper.innerHTML = images.map(function(image) {
+                        return '<div class="swiper-slide"><img src="' + image.src + '" alt="Xem ' + image.alt + '"></div>';
+                    }).join('');
+                    practiceContent.querySelector('.practice-gallery-thumbs').setAttribute(
+                        'aria-label',
+                        'Chọn ảnh ' + practiceLabel.toLowerCase()
+                    );
+
+                    practiceThumbs = new Swiper('.practice-gallery-thumbs', {
+                        slidesPerView: 3,
+                        spaceBetween: 16,
+                        loop: true,
+                        watchSlidesProgress: true,
+                        breakpoints: {
+                            769: {
+                                slidesPerView: 3,
+                                spaceBetween: 16
+                            },
+                            320: {
+                                slidesPerView: 3,
+                                spaceBetween: 10
+                            }
+                        }
+                    });
+
+                    practiceMainSwiper = new Swiper(practiceSlider, {
+                        loop: true,
+                        autoplay: {
+                            delay: 3000,
+                            disableOnInteraction: false
+                        },
+                        navigation: {
+                            nextEl: practiceSlider.querySelector('.swiper-button-next'),
+                            prevEl: practiceSlider.querySelector('.swiper-button-prev')
+                        },
+                        pagination: {
+                            el: practiceSlider.querySelector('.swiper-pagination'),
+                            clickable: true
+                        },
+                        thumbs: {
+                            swiper: practiceThumbs
+                        }
+                    });
+                    activePracticeGallery = practiceKey;
+                }
 
                 function selectPracticeTab(tab) {
                     practiceTabs.forEach(function(otherTab) {
@@ -2520,7 +2288,8 @@
                         otherTab.tabIndex = isSelected ? 0 : -1;
                     });
 
-                    var hasGallery = tab.dataset.practice === 'hospitality';
+                    var practiceKey = tab.dataset.practice;
+                    var hasGallery = Boolean(practiceGalleryImages[practiceKey]);
                     practicePanel.setAttribute('aria-labelledby', tab.id);
                     practiceContent.hidden = !hasGallery;
                     practicePlaceholder.hidden = hasGallery;
@@ -2529,11 +2298,17 @@
                         : 'Hình ảnh ' + tab.textContent.trim() + ' sẽ được cập nhật.';
 
                     if (hasGallery) {
-                        practiceMainSwiper.update();
-                        practiceThumbs.update();
+                        if (practiceKey !== activePracticeGallery) {
+                            renderPracticeGallery(practiceKey, tab.textContent.trim());
+                        } else {
+                            practiceMainSwiper.update();
+                            practiceThumbs.update();
+                        }
                         practiceMainSwiper.autoplay.start();
                     } else {
-                        practiceMainSwiper.autoplay.stop();
+                        if (practiceMainSwiper) {
+                            practiceMainSwiper.autoplay.stop();
+                        }
                     }
                 }
 
@@ -2562,6 +2337,8 @@
                         selectPracticeTab(practiceTabs[nextIndex]);
                     });
                 });
+
+                selectPracticeTab(document.querySelector('.practice-gallery-tab[aria-selected="true"]'));
             }
 
             var librarySlider = document.querySelector('.library-gallery-slider');
