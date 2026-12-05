@@ -350,6 +350,13 @@
             background: transparent;
         }
 
+        .gallery-main .swiper-wrapper,
+        .practice-gallery-slider .swiper-wrapper,
+        .library-gallery-slider .swiper-wrapper,
+        .classroom-slider .swiper-wrapper {
+            transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
         .gallery-main .swiper-slide img {
             display: block;
             width: 100%;
@@ -724,7 +731,7 @@
             border-radius: 8px;
             object-fit: cover;
             transform: scale(0.68, 0.5);
-            transition: transform 0.35s ease;
+            transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
         }
 
         .library-gallery-slider .swiper-slide-active img {
@@ -2034,12 +2041,14 @@
                     slidesPerView: 3,
                     spaceBetween: 10,
                     direction: window.innerWidth <= 768 ? 'horizontal' : 'vertical',
+                    speed: 600,
                     loop: true,
                     watchSlidesProgress: true
                 });
 
                 var galleryMain = new Swiper(main, {
                     spaceBetween: 10,
+                    speed: 650,
                     loop: true,
                     autoplay: {
                         delay: 3000,
@@ -2216,6 +2225,7 @@
                     practiceThumbs = new Swiper('.practice-gallery-thumbs', {
                         slidesPerView: 3,
                         spaceBetween: 16,
+                        speed: 600,
                         loop: true,
                         watchSlidesProgress: true,
                         breakpoints: {
@@ -2231,6 +2241,7 @@
                     });
 
                     practiceMainSwiper = new Swiper(practiceSlider, {
+                        speed: 650,
                         loop: true,
                         autoplay: {
                             delay: 3000,
@@ -2326,6 +2337,7 @@
                     slidesPerView: 3,
                     centeredSlides: true,
                     spaceBetween: 0,
+                    speed: 650,
                     initialSlide: 1,
                     loop: true,
                     breakpoints: {
@@ -2381,6 +2393,7 @@
                 classroomSlider.classList.add('has-images');
                 new Swiper(classroomSlider, {
                     loop: true,
+                    speed: 700,
                     effect: 'fade',
                     fadeEffect: {
                         crossFade: true
