@@ -450,9 +450,12 @@
         }
 
         .classroom-feature-list li {
-            display: flex;
-            align-items: flex-start;
-            gap: 12px;
+            display: grid;
+            grid-template-columns: 20px minmax(0, 1fr);
+            align-items: start;
+            column-gap: 12px;
+            min-width: 0;
+            overflow-wrap: anywhere;
         }
 
         .classroom-feature-list li::before {
@@ -963,6 +966,17 @@
             .classroom-feature-list {
                 gap: 6px;
                 font-size: 13px;
+            }
+
+            .classroom-feature-list li {
+                grid-template-columns: 18px minmax(0, 1fr);
+                column-gap: 8px;
+            }
+
+            .classroom-feature-list li::before {
+                width: 18px;
+                height: 18px;
+                flex-basis: 18px;
             }
 
             .classroom-slider {
