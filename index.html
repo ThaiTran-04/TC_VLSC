@@ -1785,6 +1785,34 @@
                 text-size-adjust: 70%;
             }
         }
+        /* FIX MOBILE: căn giữa dấu tích với nội dung phòng học */
+        @media (max-width: 768px) {
+            .classroom-feature-list {
+                -webkit-text-size-adjust: 100%;
+                text-size-adjust: 100%;
+            }
+
+            .classroom-feature-list li {
+                display: grid;
+                grid-template-columns: 18px minmax(0, 1fr);
+                align-items: center;
+                column-gap: 8px;
+                line-height: 1.45;
+                min-height: 18px;
+            }
+
+            .classroom-feature-list li::before {
+                width: 18px;
+                height: 18px;
+                margin: 0;
+                align-self: center;
+                justify-self: center;
+                display: grid;
+                place-items: center;
+                box-sizing: border-box;
+                line-height: 1;
+            }
+        }
     </style>
 </head>
 <body>
